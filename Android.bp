@@ -10,6 +10,7 @@
 cc_defaults {
     name: "libjpeg-defaults",
     cflags: [
+        "-O3",
         "-DNO_GETENV",
         "-DNO_PUTENV",
 
@@ -135,6 +136,7 @@ cc_defaults {
     // arm and arm64 only).
     arch: {
         arm: {
+            instruction_set: "arm",
             srcs: [
                 "simd/arm/aarch32/jchuff-neon.c",
                 "simd/arm/aarch32/jsimdcpu.c",
